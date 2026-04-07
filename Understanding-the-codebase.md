@@ -20,4 +20,12 @@ BadRobot[YEAR]
 ```
 
 ### Robot.py
-Most languages have a `main` file, including python, but 
+Most languages have a `main` file, including python, but FRC robots are built around a very specific technique called "Callbacks". Let's take a step back for a second.
+
+In FRC, a robot can be in five different states.
+- **Disconnected** (completely turned off)
+- **Disabled** (Robot on, Functionality disabled)
+  - Default state when robot is turned on.
+  - The code is running, but no inputs should be processed and **no physical actions should happen** like running motors.
+- **Auto** (Running completely autonomously)
+  - Usually first X seconds, (varies by year), where robot runs without any human interaction.
