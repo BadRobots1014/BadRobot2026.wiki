@@ -184,7 +184,8 @@ _2025 Smoky Mountain Regional Playoff, [first-inspires.org](https://frc-events.f
 ## How A Match Works
 
 This differs by season so check the game manual for an exact breakdown. What is consistent is that the match is broken down into three phases.
-- The **Autonomous Period**, where for X seconds at the start of the match the 
+- The **Autonomous Period**, where for X seconds at the start of the match the operates without any human input.
+- 
 
 ## Role Pins
 
