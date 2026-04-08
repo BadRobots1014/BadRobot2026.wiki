@@ -1,10 +1,10 @@
 > [!IMPORTANT]
 > 1) Nothing here is final, so make sure to check the [robotpy docs](https://robotpy.readthedocs.io/projects/pyfrc/en/stable/index.html) and [WPILib docs](https://docs.wpilib.org/en/stable/index.html) if this documentation hasn't been updated in a while.
-> 2) Most of the code is Java devs porting things to python (particularly 3rd party codebases), so keep that in mind.
+> 2) Most of the code is Java ported to python (particularly 3rd party codebases), so keep that in mind.
 > 3) I know the linter is annoying, but please use one. Thank you.
 
 ## Getting Started
-If you are new to programming, before you read anything else in this page, it is **Highly Recommended** to look through this [list of various guides to learn Python](http://docs.python-guide.org/en/latest/intro/learning/).
+If you are new to programming it is **Highly Recommended** to look through this [list of various guides to learn Python](http://docs.python-guide.org/en/latest/intro/learning/) before you read anything else in this page.
 
 Let's start with a basic file structure, and then go file by file.
 ```
@@ -24,8 +24,14 @@ Most languages have a `main` file, including python, but FRC robots are built ar
 
 In FRC, a robot can be in five different states.
 - **Disconnected** (completely turned off)
+  - Code doesn't running during this state.
 - **Disabled** (Robot on, Functionality disabled)
   - Default state when robot is turned on.
   - The code is running, but no inputs should be processed and **no physical actions should happen** like running motors.
 - **Auto** (Running completely autonomously)
   - Usually first X seconds, (varies by year), where robot runs without any human interaction.
+- **TeleOp** (Human-Operated)
+  - The majority of the game where human driver(s) control the robot.
+- **Test** (Debugging; Never used in competition)
+  - Another state that FRC adds in case a team wants special functionality only used in testing.
+
