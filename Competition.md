@@ -166,11 +166,11 @@ In an alliance there are three teams.
   - This team is invited to join after the team captain is announced. The team may **accept or decline**.
   - If accepted, the second pick joins the alliance.
   - If declined, the second pick creates their own team, assuming a spot is open, else they go back to the pool of potential teams.
-  - If they win, they go to worlds.
+  - If they win, depending on the point system *(varies by competition)*, can go to worlds
 - **The Third pick**
   - After second picks have been completed, they go in reverse order (alliance 8 -> 1).
   - The team may **accept or decline**. Only should a team decline if they are certain another alliance will choose them.
-  - they **DO NOT** go to worlds if they win.
+  - If they win, depending on the point system *(varies by competition)*, can go to worlds
 
 After alliances have been picked, they play in a double elimination bracket. The alliance with most points
 at the end of the match goes on to the next bracket. The team that loses either gets dropped to the lower bracket, or
@@ -182,6 +182,9 @@ play a best of 3 to decide the winner.
 _2025 Smoky Mountain Regional Playoff, [first-inspires.org](https://frc-events.firstinspires.org/2025/TNKN/playoffs)_
 
 ## How A Match Works
+
+This differs by season so check the game manual for an exact breakdown. What is consistent is that the match is broken down into three phases.
+- The **Autonomous Period**, where for X seconds at the start of the match the 
 
 ## Role Pins
 
