@@ -29,9 +29,9 @@ In FRC, a robot can be in five different states.
   - Default state when robot is turned on.
   - The code is running, but no inputs should be processed and **no physical actions should happen** like running motors.
 - **Auto** (Running completely autonomously)
-  - Usually first X seconds, (varies by year), where robot runs without any human interaction.
+  - Usually first X seconds, where robot runs without any human interaction.
 - **TeleOp** (Human-Operated)
   - The majority of the game where human driver(s) control the robot.
 - **Test** (Debugging; Never used in competition)
-  - Another state that FRC adds in case a team wants special functionality only used in testing.
+  - Another state for teams wanting special functionality to only be used for testing.
 
