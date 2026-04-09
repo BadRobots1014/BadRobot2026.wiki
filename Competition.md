@@ -184,8 +184,9 @@ _2025 Smoky Mountain Regional Playoff, [first-inspires.org](https://frc-events.f
 ## How A Match Works
 
 This differs by season so check the game manual for an exact breakdown. What is consistent is that the match is broken down into three phases.
-- The **Autonomous Period**, where for X seconds at the start of the match the operates without any human input.
-- 
+- **Autonomous Period**, where for X seconds at the start of the match the operates without any human input.
+- **Tele-Operated Period**, which last for the remainder of the match where the drivers are allowed to drive the robot. 
+- **Endgame** is the last 30 seconds of the Teleop period.
 
 ## Role Pins
 
