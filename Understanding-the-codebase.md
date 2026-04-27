@@ -35,3 +35,4 @@ In FRC, a robot can be in five different states.
 - **Test** (Debugging; Never used in competition)
   - Another state for teams wanting special functionality to only be used for testing.
 
+Whenever the robot enters, leaves, or is actively in any of these states we often want an action to be performed (or stopped).
