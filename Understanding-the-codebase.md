@@ -49,9 +49,6 @@ import wpilib
 from kraken_container import KrakenRobotContainer
 from neo_bot_container import NeoBotContainer
 
-KRAKEN_SERIAL = "032B4B71"
-NEO_BOT_SERIAL = "032B4B44"
-
 TEST_MODE_ENABLED = False
 
 
@@ -63,17 +60,7 @@ class MyRobot(commands2.TimedCommandRobot):
         This function is run when the robot is first started up and should be used for any
         initialization code.
         """
-
-        self.serial = wpilib.RobotController.getSerialNumber()
-        if not wpilib.RobotBase.isReal():
-            self.serial = KRAKEN_SERIAL
-
-        if self.serial == KRAKEN_SERIAL:
-            self.container = KrakenRobotContainer()
-        elif self.serial == NEO_BOT_SERIAL:
-            self.container = NeoBotContainer()
-        else:
-            print(f"Roborio Serial: {self.serial}")
+        self.container = KrakenRobotContainer()
 
     def robotPeriodic(self) -> None:
         """This function is called every 20 ms, no matter the mode. Use this for items like diagnostics
@@ -122,10 +109,6 @@ class MyRobot(commands2.TimedCommandRobot):
 
     def testInit(self) -> None:
         """This function is called once each time the robot enters Test mode."""
-        # Cancels all running commands at the start of test mode
-        commands2.CommandScheduler.getInstance().cancelAll()
-
-        self.container.driveInit()
         global TEST_MODE_ENABLED
         TEST_MODE_ENABLED = True
 
@@ -134,3 +117,10 @@ class MyRobot(commands2.TimedCommandRobot):
         global TEST_MODE_ENABLED
         TEST_MODE_ENABLED = False
 ```
+
+The example above is mostly just empty callbacks (which of course would have code). The `autonomous_command` tells the scheduler to explicitly run the auto command (explained later), and the `TEST_MODE_ENABLED` allows anywhere in the code to change behavior if needed.
+
+> [!NOTE]
+> Ideally, as little code should actually go in robot.py, and should instead go in a dedicated **Container** in case you need to run multiple robots off a shared codebase.
+
+### RobotContainer.py
